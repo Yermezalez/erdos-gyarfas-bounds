@@ -151,7 +151,8 @@ sha256sum -c SHA256SUMS.txt
 | `graph_g4_73.txt` | $n = 73,\; m = 111$, $\delta = 3$ ($d_4 = 3$), $\{C_4, C_8, \dots, C_{16}\}$-free | `6a14d5fd77acbfad...` |
 | `verify_erdos64_records.py` | Standalone zero-dependency verifier | *(see `SHA256SUMS.txt`)* |
 
-**Methodology Disclosure.** The gadget census, base-expansion search, and SAT optimizations were carried out using CaDiCaL (via PySAT) in an AI-assisted research session (with Gemini). All final graph constructions, edge lists, and proofs are completely self-contained and independently verified without external solvers by `verify_erdos64_records.py`.
+**Attribution & Methodology Disclosure.** The 3-port gadget census, base-expansion search, CaDiCaL (PySAT) SAT encodings, and mathematical write-up were produced using **Gemini (Google)** in a research session directed by the author. All final graph constructions, edge lists, and proofs are completely self-contained and independently verified without external solvers by `verify_erdos64_records.py`.
+
 
 ---
 
