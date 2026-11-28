@@ -25,4 +25,7 @@ sha256sum -c SHA256SUMS.txt
 * **Cubic $f(5) \le 370$:** Expansion of the 30-vertex Tutte–Coxeter graph (bipartite, girth 8, 90 eight-cycles, 72 ten-cycles) using 20 copies of the 15-vertex cubic gadget $H_{15}$ and 10 copies of the 7-vertex cubic gadget $H_7$. Every 8-cycle lifts to length $\ge 33$, every 10-cycle to $\ge 40$, and every $\ge 12$-cycle to $\ge 36$.
 * **8-vertex 2-boost gadget $H_8^*$ & $g(4) \le 72, g(5) \le 345$:** Adding a single internal degree-4 vertex yields a $\{C_4, C_8\}$-free 3-port gadget $H_8^*$ with port-to-port path-length sets $[4..8], [4..8], [3..8]$. Expanding Petersen with `6 H8* + 3 H7 + 1 T3` gives $n=72$ (`3 H8* + 7 H7` gives $n=73$); expanding Tutte–Coxeter with `15 H15 + 15 H8*` gives $n=345$.
 
-Computations were performed using CaDiCaL (PySAT) with AI assistance; all graphs and proofs are independently verified by `verify_erdos64_records.py`.
+## Attribution & Methodology
+
+The graph constructions, SAT encodings (CaDiCaL via PySAT), mathematical proofs, and standalone verification script were developed using **Gemini (Google)** in a human-directed research session. All four final graphs and proofs are independently verified with zero external dependencies by `verify_erdos64_records.py`.
+
